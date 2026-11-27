@@ -1,3 +1,5 @@
+<img src="assets/profile.png" alt="Gabrial Brooks" width="180">
+
 # Hi, I'm Gabrial Brooks 👋
 
 I'm **Gabrial** — a **Full Stack Developer** building for the web, from interfaces to APIs and the tooling around them.
